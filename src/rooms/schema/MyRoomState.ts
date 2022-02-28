@@ -25,7 +25,7 @@ export class Player extends Schema {
 
 export class MyRoomState extends Schema {
   @type("string")
-  state: string = "pending"; // pending / telling / picking / voting
+  state: string = "pending"; // pending / telling / picking / voting / ending
 
   @type({ map: Player })
   players = new MapSchema<Player>();
